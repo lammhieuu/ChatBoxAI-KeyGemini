@@ -1,0 +1,8 @@
+google-genai
+sentence-transformers
+faiss-cpu
+flask
+python-dotenv
+flask-cors
+PyPDF2
+python-docx
